@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { Fragment, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { contact, copy, type Lang } from "./content";
 import {
   prefersReducedMotion,
@@ -37,10 +37,13 @@ const css = (vars: Record<string, string | number>) => vars as CSSProperties;
 function Headline({ text }: { text: string }) {
   return (
     <h1 className="headline" aria-label={text}>
-      {text.split(" ").map((w, i) => (
-        <span className="word" aria-hidden="true" key={`${w}-${i}`} style={css({ "--i": i })}>
-          <span>{w}</span>{" "}
-        </span>
+      {text.split(" ").map((w, i, all) => (
+        <Fragment key={`${w}-${i}`}>
+          <span className={i >= all.length - 4 ? "word accent" : "word"} aria-hidden="true" style={css({ "--i": i })}>
+            <span>{w}</span>
+          </span>
+          {i < all.length - 1 ? " " : null}
+        </Fragment>
       ))}
     </h1>
   );
