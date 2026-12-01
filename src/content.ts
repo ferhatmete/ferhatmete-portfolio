@@ -61,6 +61,7 @@ export const copy: Record<Lang, Copy> = {
         { date: "Ağustos 2026", iso: "2026-08", text: "CalorieSignal Google Play'de yayında", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria Google Play'de yayına çıktı, bugün 100'ü aşkın indirmesi var", href: "#asteria" },
         { date: "2023 – 2026", iso: "2023-05", text: "iyziShip mobil uygulaması React Native ile sıfırdan yazıldı", href: "#iyziship" },
+        { date: "2023", iso: "2023-11", text: "Sayfa tasarımlarını yaptığım emaayakkabi.com, Altın Örümcek'te kategori ikincisi oldu", href: "#igo" },
       ],
     },
     experience: {
@@ -99,9 +100,10 @@ export const copy: Record<Lang, Copy> = {
           start: "2022-03",
           summary: "İstanbul merkezli dijital ajans.",
           points: [
+            "EMA Safety Shoes (emaayakkabi.com) web sitesinin sayfa tasarımlarını yaptım; proje 21. Altın Örümcek Ödülleri'nde Üretim ve Sanayi kategorisinde ikinci oldu.",
             "Ajansın müşteri projelerinde duyarlı ve tarayıcılar arası uyumlu arayüzler geliştirdim.",
           ],
-          stack: [],
+          stack: ["HTML", "CSS", "SCSS", "JavaScript", "Bootstrap"],
         },
       ],
     },
@@ -181,6 +183,7 @@ export const copy: Record<Lang, Copy> = {
         { date: "Aug 2026", iso: "2026-08", text: "CalorieSignal went live on Google Play", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria launched on Google Play and now has 100+ downloads", href: "#asteria" },
         { date: "2023 – 2026", iso: "2023-05", text: "Built the iyziShip mobile app from scratch in React Native", href: "#iyziship" },
+        { date: "2023", iso: "2023-11", text: "emaayakkabi.com, which I designed pages for, took second place at the Golden Spider Awards", href: "#igo" },
       ],
     },
     experience: {
@@ -219,9 +222,10 @@ export const copy: Record<Lang, Copy> = {
           start: "2022-03",
           summary: "A digital agency based in Istanbul.",
           points: [
+            "Designed the page layouts of the EMA Safety Shoes website (emaayakkabi.com), which won second place in Manufacturing & Industry at the 21st Golden Spider Awards.",
             "Built responsive, cross-browser interfaces for client projects.",
           ],
-          stack: [],
+          stack: ["HTML", "CSS", "SCSS", "JavaScript", "Bootstrap"],
         },
       ],
     },
