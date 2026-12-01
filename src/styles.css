@@ -342,6 +342,7 @@ ol {
   letter-spacing: -0.035em;
   font-weight: 800;
   max-width: 19ch;
+  text-wrap: balance;
 }
 .word {
   display: inline-block;
@@ -357,7 +358,7 @@ ol {
   animation-delay: calc(0.15s + var(--i) * 0.07s);
 }
 .word.accent > span {
-  background: linear-gradient(90deg, var(--ink), var(--cobalt) 60%, var(--mint));
+  background: linear-gradient(90deg, #8fb0ff, var(--mint));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

@@ -97,11 +97,12 @@ export const copy: Record<Lang, Copy> = {
         },
         {
           role: "Junior Frontend Developer",
-          company: "iGO Aİmalathane",
+          company: "iGOA İmalathane",
           period: "Mart 2022 – Ocak 2023",
           start: "2022-03",
           summary: "İstanbul merkezli dijital ajans.",
           points: [
+            "Halk Yatırım kurumsal web sitesinin frontend geliştirmesini yaptım.",
             "EMA Safety Shoes (emaayakkabi.com) web sitesinin sayfa tasarımlarını yaptım; proje 21. Altın Örümcek Ödülleri'nde Üretim ve Sanayi kategorisinde ikinci oldu.",
             "Ajansın müşteri projelerinde duyarlı ve tarayıcılar arası uyumlu arayüzler geliştirdim.",
           ],
@@ -237,11 +238,12 @@ export const copy: Record<Lang, Copy> = {
         },
         {
           role: "Junior Frontend Developer",
-          company: "iGO Aİmalathane",
+          company: "iGOA İmalathane",
           period: "Mar 2022 – Jan 2023",
           start: "2022-03",
           summary: "A digital agency based in Istanbul.",
           points: [
+            "Built the frontend of Halk Yatırım's corporate website.",
             "Designed the page layouts of the EMA Safety Shoes website (emaayakkabi.com), which won second place in Manufacturing & Industry at the 21st Golden Spider Awards.",
             "Built responsive, cross-browser interfaces for client projects.",
           ],
