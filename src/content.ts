@@ -52,7 +52,7 @@ export const copy: Record<Lang, Copy> = {
       greeting: "Merhaba, ben Ferhat.",
       headline: "Arayüz geliştiriyorum. Gerektiğinde uygulamanın tamamını da.",
       body:
-        "İstanbul'da yaşayan Frontend Developer'ım. 4,5 yılı aşkın süredir React, TypeScript ve React Native ile lojistik panelleri, cihaz takip ekranları ve kurumsal web siteleri geliştiriyorum. İki mobil uygulamamı da baştan sona kendim yazıp Google Play'de yayına aldım.",
+        "İstanbul'da yaşayan Frontend Developer'ım. 4,5 yılı aşkın süredir React ve TypeScript ile lojistik panelleri, cihaz takip ekranları ve kurumsal web siteleri geliştiriyorum. React Native ile iki mobil uygulamamı da baştan sona kendim yazıp Google Play'de yayına aldım.",
       ctaCv: "CV'yi indir",
       ctaMail: "E-posta gönder",
       open: "Yeni bir frontend pozisyonu arıyorum",
@@ -62,7 +62,7 @@ export const copy: Record<Lang, Copy> = {
       items: [
         { date: "Ağustos 2026", iso: "2026-08", text: "CalorieSignal Google Play'de yayında", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria Google Play'de yayına çıktı, bugün 100'ü aşkın indirmesi var", href: "#asteria" },
-        { date: "2023 – 2026", iso: "2023-08", text: "iyziShip mobil uygulaması React Native ile sıfırdan yazıldı", href: "#iyziship" },
+        { date: "2023 – 2026", iso: "2023-08", text: "iyziShip web sitesi ve gönderi yönetim paneli", href: "#iyziship" },
         { date: "2023", iso: "2023-11", text: "Sayfa tasarımlarını yaptığım emaayakkabi.com, Altın Örümcek'te kategori ikincisi oldu", href: "#igo" },
       ],
     },
@@ -77,11 +77,10 @@ export const copy: Record<Lang, Copy> = {
           start: "2023-08",
           summary: "E-ticaret gönderilerinin yönetildiği kargo platformu.",
           points: [
-            "Platformun web arayüzlerini React, TypeScript ve SCSS ile geliştirdim.",
-            "Şirketin mobil uygulamasını React Native (Expo) ile sıfırdan yazdım: kimlik doğrulama, gönderi ve finans istatistiklerini gösteren kontrol paneli, profil ekranları.",
-            "REST API servis katmanını ve EAS derleme yapılandırmasını kurdum.",
+            "Platformun web sitesini React, TypeScript ve SCSS ile geliştirdim.",
+            "Gönderilerin yönetildiği admin panelinin arayüzlerini geliştirdim ve REST API'lerle entegre ettim.",
           ],
-          stack: ["React", "TypeScript", "React Native", "Expo", "SCSS"],
+          stack: ["React", "TypeScript", "SCSS", "REST API"],
         },
         {
           role: "Frontend Developer",
@@ -193,7 +192,7 @@ export const copy: Record<Lang, Copy> = {
       greeting: "Hi, I'm Ferhat.",
       headline: "I build interfaces. And, when needed, the whole app.",
       body:
-        "I'm a Frontend Developer based in Istanbul. For 4.5+ years I've built logistics dashboards, device monitoring screens and corporate websites with React, TypeScript and React Native. I also wrote and shipped two mobile apps of my own to Google Play.",
+        "I'm a Frontend Developer based in Istanbul. For 4.5+ years I've built logistics dashboards, device monitoring screens and corporate websites with React and TypeScript. I also wrote and shipped two mobile apps of my own to Google Play with React Native.",
       ctaCv: "Download CV",
       ctaMail: "Send an email",
       open: "Open to new frontend roles",
@@ -203,7 +202,7 @@ export const copy: Record<Lang, Copy> = {
       items: [
         { date: "Aug 2026", iso: "2026-08", text: "CalorieSignal went live on Google Play", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria launched on Google Play and now has 100+ downloads", href: "#asteria" },
-        { date: "2023 – 2026", iso: "2023-08", text: "Built the iyziShip mobile app from scratch in React Native", href: "#iyziship" },
+        { date: "2023 – 2026", iso: "2023-08", text: "iyziShip website and shipment admin panel", href: "#iyziship" },
         { date: "2023", iso: "2023-11", text: "emaayakkabi.com, which I designed pages for, took second place at the Golden Spider Awards", href: "#igo" },
       ],
     },
@@ -218,11 +217,10 @@ export const copy: Record<Lang, Copy> = {
           start: "2023-08",
           summary: "A shipping platform for e-commerce sellers.",
           points: [
-            "Built the platform's web interfaces with React, TypeScript and SCSS.",
-            "Wrote the company's mobile app from scratch with React Native (Expo): authentication, a dashboard with shipment and financial statistics, and profile screens.",
-            "Set up the REST API service layer and EAS build configuration.",
+            "Built the platform's website with React, TypeScript and SCSS.",
+            "Built the interfaces of the admin panel used to manage shipments and integrated them with REST APIs.",
           ],
-          stack: ["React", "TypeScript", "React Native", "Expo", "SCSS"],
+          stack: ["React", "TypeScript", "SCSS", "REST API"],
         },
         {
           role: "Frontend Developer",
