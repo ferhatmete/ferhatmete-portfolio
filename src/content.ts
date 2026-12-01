@@ -60,19 +60,19 @@ export const copy: Record<Lang, Copy> = {
       items: [
         { date: "Ağustos 2026", iso: "2026-08", text: "CalorieSignal Google Play'de yayında", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria Google Play'de yayına çıktı, bugün 100'ü aşkın indirmesi var", href: "#asteria" },
-        { date: "2023 – 2026", iso: "2023-05", text: "iyziShip mobil uygulaması React Native ile sıfırdan yazıldı", href: "#iyziship" },
+        { date: "2023 – 2026", iso: "2023-08", text: "iyziShip mobil uygulaması React Native ile sıfırdan yazıldı", href: "#iyziship" },
         { date: "2023", iso: "2023-11", text: "Sayfa tasarımlarını yaptığım emaayakkabi.com, Altın Örümcek'te kategori ikincisi oldu", href: "#igo" },
       ],
     },
     experience: {
       title: "Deneyim",
-      intro: "Ajansta başladım, Ar-Ge'den geçip bir lojistik ürününde 3,5 yıl çalıştım.",
+      intro: "Ajansta başladım, Ar-Ge'den geçip bir lojistik ürününde 3 yılı aşkın süre çalıştım.",
       jobs: [
         {
           role: "Frontend Developer",
           company: "iyziShip",
-          period: "Mayıs 2023 – Ekim 2026",
-          start: "2023-05",
+          period: "Ağustos 2023 – Ekim 2026",
+          start: "2023-08",
           summary: "E-ticaret gönderilerinin yönetildiği kargo platformu.",
           points: [
             "Platformun web arayüzlerini React, TypeScript ve SCSS ile geliştirdim.",
@@ -182,19 +182,19 @@ export const copy: Record<Lang, Copy> = {
       items: [
         { date: "Aug 2026", iso: "2026-08", text: "CalorieSignal went live on Google Play", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria launched on Google Play and now has 100+ downloads", href: "#asteria" },
-        { date: "2023 – 2026", iso: "2023-05", text: "Built the iyziShip mobile app from scratch in React Native", href: "#iyziship" },
+        { date: "2023 – 2026", iso: "2023-08", text: "Built the iyziShip mobile app from scratch in React Native", href: "#iyziship" },
         { date: "2023", iso: "2023-11", text: "emaayakkabi.com, which I designed pages for, took second place at the Golden Spider Awards", href: "#igo" },
       ],
     },
     experience: {
       title: "Experience",
-      intro: "Started at an agency, moved through R&D, then spent 3.5 years on a logistics product.",
+      intro: "Started at an agency, moved through R&D, then spent 3+ years on a logistics product.",
       jobs: [
         {
           role: "Frontend Developer",
           company: "iyziShip",
-          period: "May 2023 – Oct 2026",
-          start: "2023-05",
+          period: "Aug 2023 – Oct 2026",
+          start: "2023-08",
           summary: "A shipping platform for e-commerce sellers.",
           points: [
             "Built the platform's web interfaces with React, TypeScript and SCSS.",
