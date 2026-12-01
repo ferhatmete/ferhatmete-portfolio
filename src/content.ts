@@ -75,7 +75,7 @@ export const copy: Record<Lang, Copy> = {
           company: "iyziShip",
           period: "Ağustos 2023 – Ekim 2026",
           start: "2023-08",
-          summary: "E-ticaret gönderilerinin yönetildiği kargo platformu.",
+          summary: "20.000'den fazla kullanıcısı olan e-ticaret kargo platformu.",
           points: [
             "Platformun web sitesini React, TypeScript ve SCSS ile geliştirdim.",
             "Gönderilerin yönetildiği admin panelinin arayüzlerini geliştirdim ve REST API'lerle entegre ettim.",
@@ -89,7 +89,7 @@ export const copy: Record<Lang, Copy> = {
           start: "2023-01",
           summary: "Hava temizleme cihazları üreten Ar-Ge şirketi.",
           points: [
-            "Ar-Ge ekibi için cihazların uzaktan takip edildiği yönetim panellerini geliştirdim.",
+            "Ar-Ge ekibi için 1.000'den fazla cihazın uzaktan takip edildiği, 30'dan fazla sayfa ve modülden oluşan yönetim panelini geliştirdim.",
             "Panelleri REST API'lerle entegre ederek cihaz verilerinin arayüzde izlenmesini sağladım.",
           ],
           stack: ["React", "Next.js", "SCSS", "REST API"],
@@ -169,9 +169,9 @@ export const copy: Record<Lang, Copy> = {
     footer: "Bu siteyi React, TypeScript ve Vite ile kendim geliştirdim.",
     stats: [
       { value: 4.5, decimals: 1, suffix: "+", label: "yıl deneyim" },
-      { value: 3, suffix: "", label: "şirket" },
+      { value: 20000, suffix: "+", label: "kullanıcılı platform (iyziShip)" },
+      { value: 1000, suffix: "+", label: "cihaz takip eden panel (Sercair)" },
       { value: 2, suffix: "", label: "yayındaki uygulama" },
-      { value: 100, suffix: "+", label: "Asteria indirmesi" },
     ],
     ui: {
       delivered: "Teslim edildi",
@@ -215,7 +215,7 @@ export const copy: Record<Lang, Copy> = {
           company: "iyziShip",
           period: "Aug 2023 – Oct 2026",
           start: "2023-08",
-          summary: "A shipping platform for e-commerce sellers.",
+          summary: "An e-commerce shipping platform with 20,000+ users.",
           points: [
             "Built the platform's website with React, TypeScript and SCSS.",
             "Built the interfaces of the admin panel used to manage shipments and integrated them with REST APIs.",
@@ -229,7 +229,7 @@ export const copy: Record<Lang, Copy> = {
           start: "2023-01",
           summary: "An R&D company building air purification devices.",
           points: [
-            "Built admin dashboards for the R&D team to monitor devices remotely.",
+            "Built a 30+ page admin dashboard for the R&D team to monitor 1,000+ devices remotely.",
             "Integrated the dashboards with REST APIs to display live device data.",
           ],
           stack: ["React", "Next.js", "SCSS", "REST API"],
@@ -309,9 +309,9 @@ export const copy: Record<Lang, Copy> = {
     footer: "I built this site myself with React, TypeScript and Vite.",
     stats: [
       { value: 4.5, decimals: 1, suffix: "+", label: "years of experience" },
-      { value: 3, suffix: "", label: "companies" },
+      { value: 20000, suffix: "+", label: "users on the platform (iyziShip)" },
+      { value: 1000, suffix: "+", label: "devices monitored (Sercair)" },
       { value: 2, suffix: "", label: "apps live" },
-      { value: 100, suffix: "+", label: "Asteria downloads" },
     ],
     ui: {
       delivered: "Delivered",
