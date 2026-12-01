@@ -121,7 +121,7 @@ export default function App() {
                       <li key={p}>{p}</li>
                     ))}
                   </ul>
-                  <p className="stack">{job.stack.join(", ")}</p>
+                  {job.stack.length > 0 && <p className="stack">{job.stack.join(", ")}</p>}
                 </div>
               </li>
             ))}

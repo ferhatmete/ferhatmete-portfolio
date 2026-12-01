@@ -50,7 +50,7 @@ export const copy: Record<Lang, Copy> = {
       greeting: "Merhaba, ben Ferhat.",
       headline: "Arayüz geliştiriyorum. Gerektiğinde uygulamanın tamamını da.",
       body:
-        "İstanbul'da yaşayan Frontend Developer'ım. 4,5 yılı aşkın süredir React, TypeScript ve React Native ile lojistik panelleri, cihaz takip ekranları ve ödüllü web siteleri geliştiriyorum. İki mobil uygulamamı da baştan sona kendim yazıp Google Play'de yayına aldım.",
+        "İstanbul'da yaşayan Frontend Developer'ım. 4,5 yılı aşkın süredir React, TypeScript ve React Native ile lojistik panelleri, cihaz takip ekranları ve kurumsal web siteleri geliştiriyorum. İki mobil uygulamamı da baştan sona kendim yazıp Google Play'de yayına aldım.",
       ctaCv: "CV'yi indir",
       ctaMail: "E-posta gönder",
       open: "Yeni bir frontend pozisyonu arıyorum",
@@ -61,7 +61,6 @@ export const copy: Record<Lang, Copy> = {
         { date: "Ağustos 2026", iso: "2026-08", text: "CalorieSignal Google Play'de yayında", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria Google Play'de yayına çıktı, bugün 100'ü aşkın indirmesi var", href: "#asteria" },
         { date: "2023 – 2026", iso: "2023-05", text: "iyziShip mobil uygulaması React Native ile sıfırdan yazıldı", href: "#iyziship" },
-        { date: "2022", iso: "2022-11", text: "ilkborsa.com, Altın Örümcek'te Mikrosite birincisi oldu", href: "#igo" },
       ],
     },
     experience: {
@@ -77,9 +76,9 @@ export const copy: Record<Lang, Copy> = {
           points: [
             "Platformun web arayüzlerini React, TypeScript ve SCSS ile geliştirdim.",
             "Şirketin mobil uygulamasını React Native (Expo) ile sıfırdan yazdım: kimlik doğrulama, gönderi ve finans istatistiklerini gösteren kontrol paneli, profil ekranları.",
-            "Uygulama durumunu Zustand ile yönettim; REST API servis katmanını ve EAS derleme yapılandırmasını kurdum.",
+            "REST API servis katmanını ve EAS derleme yapılandırmasını kurdum.",
           ],
-          stack: ["React", "TypeScript", "React Native", "Expo", "Zustand", "SCSS"],
+          stack: ["React", "TypeScript", "React Native", "Expo", "SCSS"],
         },
         {
           role: "Frontend Developer",
@@ -91,19 +90,18 @@ export const copy: Record<Lang, Copy> = {
             "Ar-Ge ekibi için cihazların uzaktan takip edildiği yönetim panellerini geliştirdim.",
             "Panelleri REST API'lerle entegre ederek cihaz verilerinin arayüzde izlenmesini sağladım.",
           ],
-          stack: ["React", "Next.js", "REST API"],
+          stack: ["React", "Next.js", "SCSS", "REST API"],
         },
         {
           role: "Junior Frontend Developer",
           company: "iGO Aİmalathane",
           period: "Mart 2022 – Ocak 2023",
           start: "2022-03",
-          summary: "Ödüllü işler çıkaran dijital ajans.",
+          summary: "İstanbul merkezli dijital ajans.",
           points: [
-            "Halk Yatırım için hazırlanan ilkborsa.com mikrositesini geliştirdim; proje 20. Altın Örümcek Ödülleri'nde Mikrosite kategorisinde birinci oldu.",
-            "Ajansın müşteri projelerinde React ile duyarlı ve tarayıcılar arası uyumlu arayüzler geliştirdim.",
+            "Ajansın müşteri projelerinde duyarlı ve tarayıcılar arası uyumlu arayüzler geliştirdim.",
           ],
-          stack: ["React", "JavaScript", "SCSS"],
+          stack: [],
         },
       ],
     },
@@ -145,7 +143,7 @@ export const copy: Record<Lang, Copy> = {
       title: "Kullandığım teknolojiler",
       groups: [
         { name: "Diller", items: ["TypeScript", "JavaScript", "HTML", "CSS", "SCSS"] },
-        { name: "Web", items: ["React", "Next.js", "Redux", "Zustand", "Tailwind CSS", "Bootstrap"] },
+        { name: "Web", items: ["React", "Next.js", "Redux", "Tailwind CSS", "Bootstrap"] },
         { name: "Mobil", items: ["React Native", "Expo", "EAS", "Google Play Console"] },
         { name: "Backend ve araçlar", items: ["Node.js", "Express", "PostgreSQL", "Prisma", "Git", "Figma"] },
       ],
@@ -172,7 +170,7 @@ export const copy: Record<Lang, Copy> = {
       greeting: "Hi, I'm Ferhat.",
       headline: "I build interfaces. And, when needed, the whole app.",
       body:
-        "I'm a Frontend Developer based in Istanbul. For 4.5+ years I've built logistics dashboards, device monitoring screens and award-winning websites with React, TypeScript and React Native. I also wrote and shipped two mobile apps of my own to Google Play.",
+        "I'm a Frontend Developer based in Istanbul. For 4.5+ years I've built logistics dashboards, device monitoring screens and corporate websites with React, TypeScript and React Native. I also wrote and shipped two mobile apps of my own to Google Play.",
       ctaCv: "Download CV",
       ctaMail: "Send an email",
       open: "Open to new frontend roles",
@@ -183,7 +181,6 @@ export const copy: Record<Lang, Copy> = {
         { date: "Aug 2026", iso: "2026-08", text: "CalorieSignal went live on Google Play", href: "#calorie-signal" },
         { date: "2025", iso: "2025-12", text: "Asteria launched on Google Play and now has 100+ downloads", href: "#asteria" },
         { date: "2023 – 2026", iso: "2023-05", text: "Built the iyziShip mobile app from scratch in React Native", href: "#iyziship" },
-        { date: "2022", iso: "2022-11", text: "ilkborsa.com won first place for Microsite at the Golden Spider Awards", href: "#igo" },
       ],
     },
     experience: {
@@ -199,9 +196,9 @@ export const copy: Record<Lang, Copy> = {
           points: [
             "Built the platform's web interfaces with React, TypeScript and SCSS.",
             "Wrote the company's mobile app from scratch with React Native (Expo): authentication, a dashboard with shipment and financial statistics, and profile screens.",
-            "Managed state with Zustand; set up the REST API service layer and EAS build configuration.",
+            "Set up the REST API service layer and EAS build configuration.",
           ],
-          stack: ["React", "TypeScript", "React Native", "Expo", "Zustand", "SCSS"],
+          stack: ["React", "TypeScript", "React Native", "Expo", "SCSS"],
         },
         {
           role: "Frontend Developer",
@@ -213,19 +210,18 @@ export const copy: Record<Lang, Copy> = {
             "Built admin dashboards for the R&D team to monitor devices remotely.",
             "Integrated the dashboards with REST APIs to display live device data.",
           ],
-          stack: ["React", "Next.js", "REST API"],
+          stack: ["React", "Next.js", "SCSS", "REST API"],
         },
         {
           role: "Junior Frontend Developer",
           company: "iGO Aİmalathane",
           period: "Mar 2022 – Jan 2023",
           start: "2022-03",
-          summary: "An award-winning digital agency.",
+          summary: "A digital agency based in Istanbul.",
           points: [
-            "Developed the ilkborsa.com microsite for Halk Yatırım, which won first place in the Microsite category at the 20th Golden Spider Awards.",
-            "Built responsive, cross-browser interfaces with React for client projects.",
+            "Built responsive, cross-browser interfaces for client projects.",
           ],
-          stack: ["React", "JavaScript", "SCSS"],
+          stack: [],
         },
       ],
     },
@@ -267,7 +263,7 @@ export const copy: Record<Lang, Copy> = {
       title: "What I work with",
       groups: [
         { name: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS", "SCSS"] },
-        { name: "Web", items: ["React", "Next.js", "Redux", "Zustand", "Tailwind CSS", "Bootstrap"] },
+        { name: "Web", items: ["React", "Next.js", "Redux", "Tailwind CSS", "Bootstrap"] },
         { name: "Mobile", items: ["React Native", "Expo", "EAS", "Google Play Console"] },
         { name: "Backend & tools", items: ["Node.js", "Express", "PostgreSQL", "Prisma", "Git", "Figma"] },
       ],
