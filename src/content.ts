@@ -41,6 +41,8 @@ type Copy = {
   education: { title: string; items: { school: string; detail: string; period: string }[] };
   contact: { title: string; body: string; mail: string; call: string };
   footer: string;
+  stats: { value: number; decimals?: number; suffix: string; label: string }[];
+  ui: { delivered: string; inTransit: string; tracking: string; stackLabel: string; scanning: string; kcal: string; macros: [string, string, string]; daily: string; card: string; skip: string };
 };
 
 export const copy: Record<Lang, Copy> = {
@@ -165,6 +167,24 @@ export const copy: Record<Lang, Copy> = {
       call: "Telefon",
     },
     footer: "Bu siteyi React, TypeScript ve Vite ile kendim geliştirdim.",
+    stats: [
+      { value: 4.5, decimals: 1, suffix: "+", label: "yıl deneyim" },
+      { value: 3, suffix: "", label: "şirket" },
+      { value: 2, suffix: "", label: "yayındaki uygulama" },
+      { value: 100, suffix: "+", label: "Asteria indirmesi" },
+    ],
+    ui: {
+      delivered: "Teslim edildi",
+      inTransit: "Yolda",
+      tracking: "Takip no: FM-2026",
+      stackLabel: "Her gün kullandığım teknolojiler",
+      scanning: "Taranıyor",
+      kcal: "kcal",
+      macros: ["Protein", "Karbonhidrat", "Yağ"],
+      daily: "Günün yorumu",
+      card: "Yıldız",
+      skip: "İçeriğe geç",
+    },
   },
   en: {
     nav: { experience: "Experience", projects: "Projects", contact: "Contact", cv: "Download CV", langSwitch: "Türkçe" },
@@ -287,5 +307,23 @@ export const copy: Record<Lang, Copy> = {
       call: "Phone",
     },
     footer: "I built this site myself with React, TypeScript and Vite.",
+    stats: [
+      { value: 4.5, decimals: 1, suffix: "+", label: "years of experience" },
+      { value: 3, suffix: "", label: "companies" },
+      { value: 2, suffix: "", label: "apps live" },
+      { value: 100, suffix: "+", label: "Asteria downloads" },
+    ],
+    ui: {
+      delivered: "Delivered",
+      inTransit: "In transit",
+      tracking: "Tracking no: FM-2026",
+      stackLabel: "Tools I use every day",
+      scanning: "Scanning",
+      kcal: "kcal",
+      macros: ["Protein", "Carbs", "Fat"],
+      daily: "Today's reading",
+      card: "The Star",
+      skip: "Skip to content",
+    },
   },
 };
