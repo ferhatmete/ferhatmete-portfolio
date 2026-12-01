@@ -208,7 +208,7 @@ function AsteriaPhone({ ui }: { ui: UI }) {
           ))}
         </svg>
         <div className="wheel">
-          {["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"].map((z, i) => (
+          {["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"].map((z) => z + "\uFE0E").map((z, i) => (
             <span key={z} style={css({ "--a": `${i * 30}deg` })}>
               {z}
             </span>

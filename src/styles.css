@@ -954,9 +954,9 @@ ol {
 }
 .plate {
   position: relative;
-  width: 140px;
-  height: 140px;
-  margin: 18px auto 12px;
+  width: 118px;
+  height: 118px;
+  margin: 12px auto 8px;
   border-radius: 50%;
   background: radial-gradient(circle, #fff 55%, #e3ece7 56%, #fff 70%);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
@@ -967,24 +967,24 @@ ol {
   border-radius: 50%;
 }
 .f1 {
-  width: 56px;
-  height: 44px;
-  left: 26px;
-  top: 34px;
+  width: 48px;
+  height: 38px;
+  left: 20px;
+  top: 28px;
   background: radial-gradient(circle at 40% 40%, #ffcf6e, #e89a2c);
 }
 .f2 {
-  width: 46px;
-  height: 46px;
-  right: 24px;
-  top: 44px;
+  width: 40px;
+  height: 40px;
+  right: 18px;
+  top: 36px;
   background: radial-gradient(circle at 40% 40%, #7fd88f, #2f9a4c);
 }
 .f3 {
-  width: 50px;
-  height: 30px;
-  left: 46px;
-  bottom: 26px;
+  width: 44px;
+  height: 26px;
+  left: 38px;
+  bottom: 22px;
   background: radial-gradient(circle at 40% 40%, #f08a7a, #c4473c);
 }
 .scanline {
@@ -1015,7 +1015,7 @@ ol {
     transform: translateY(6px);
   }
   50% {
-    transform: translateY(132px);
+    transform: translateY(110px);
   }
 }
 .kcal {
@@ -1030,8 +1030,8 @@ ol {
 }
 .macros {
   display: grid;
-  gap: 8px;
-  margin-top: 10px;
+  gap: 6px;
+  margin-top: 6px;
 }
 .macros li {
   display: grid;
@@ -1134,7 +1134,9 @@ ol {
   margin: -9px;
   display: grid;
   place-items: center;
-  font-size: 12px;
+  font-size: 13px;
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols", "DejaVu Sans", serif;
+  font-variant-emoji: text;
   color: #cbbcff;
   transform: rotate(var(--a)) translateY(-68px) rotate(calc(-1 * var(--a)));
 }
